@@ -1,0 +1,23 @@
+{
+  "imagePath": "cible/carte_luminance.png",
+  "metadata": null,
+  "name": "carte",
+  "type": "PLANAR",
+  "properties": {
+    "left": 0,
+    "top": 115,
+    "width": 1688,
+    "height": 2251,
+    "isRotated": true,
+    "originalWidth": 1688,
+    "originalHeight": 2480
+  },
+  "resources": {
+    "originalImage": "carte_original.png",
+    "croppedImage": "carte_cropped.png",
+    "thumbnailImage": "carte_thumbnail.png",
+    "luminanceImage": "carte_luminance.png"
+  },
+  "created": 1797083071166,
+  "updated": 1797083071166
+}
