@@ -2,20 +2,22 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- This product includes the XR Engine software developed by Niantic Spatial, Inc. Copyright © 2026 Niantic Spatial, Inc. All rights reserved.
+     It is provided "as is", without warranties, under the XR Engine License Agreement: xr-slam/LICENSE and https://github.com/8thwall/engine/blob/main/LICENSE -->
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>A little village is hiding in your card</title>
-<meta name="description" content="Aim your phone at the Christmas card and watch the paper village stand up.">
+<title>There is a little village in your card</title>
+<meta name="description" content="Look at the Christmas card with your phone and see the paper village.">
 <meta name="theme-color" content="#a9bfd6">
 <meta name="robots" content="noindex">
 <link rel="icon" href="img/icone.png">
 <link rel="apple-touch-icon" href="img/icone.png">
 <link rel="preload" href="polices/titre.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="carte.css?57117116">
+<link rel="stylesheet" href="carte.css?02af6ead">
 </head>
 <body class="accueil">
 <canvas id="camera" aria-hidden="true"></canvas>
 <div id="penombre" aria-hidden="true"></div>
-<canvas id="scene" role="img" aria-label="A paper Christmas village standing on the card"></canvas>
+<canvas id="scene" role="img" aria-label="A paper Christmas village on the card"></canvas>
 
 <main id="accueil">
   <div class="decor" aria-hidden="true">
@@ -24,37 +26,37 @@
     <i class="colline loin"></i><i class="colline"></i>
   </div>
   <header>
-    <h1>A little village is hiding in your card</h1>
-    <p>Lay the card flat, picture side up, then aim your phone at it.</p>
+    <h1>There is a little village in your card</h1>
+    <p>Put the card on a table, picture up. Then look at it with your phone.</p>
   </header>
   <div class="agir">
     <button id="ouvrir" class="fanion" type="button"><span>Open the card</span></button>
-    <button id="sans" class="lien" type="button">Watch it without the camera</button>
-    <p class="note">Turn the sound on. The camera picture stays on your phone.</p>
+    <button id="sans" class="lien" type="button">See it without the camera</button>
+    <p class="note">Turn the sound on. Your pictures stay on your phone.</p>
   </div>
 </main>
 
 <section id="viser" hidden aria-live="polite">
   <div class="modele"><img src="img/carte-mini.webp" alt="The picture on the front of the card"></div>
-  <p id="viser-mot">Aim at this picture on your card</p>
-  <button id="viser-sans" class="fanion petit" type="button" hidden><span>Watch it without the card</span></button>
+  <p id="viser-mot">Show this picture to your camera</p>
+  <button id="viser-sans" class="fanion petit" type="button" hidden><span>See it without the card</span></button>
 </section>
 
 <div id="bande" class="papier" hidden aria-live="polite"><p></p><button type="button" hidden></button></div>
 
 <nav id="reglages" aria-label="Settings">
-  <button id="ciel" type="button" aria-label="Switch to evening"><img src="img/lune.webp" alt="" width="60" height="60"></button>
+  <button id="ciel" type="button" aria-label="See the night"><img src="img/lune.webp" alt="" width="60" height="60"></button>
   <button id="son" type="button" aria-label="Turn the sound off" hidden><img src="img/son.webp" alt="" width="60" height="60"></button>
 </nav>
 
 <dialog id="lettre" aria-labelledby="lettre-titre">
   <div class="feuille">
     <div class="pli haut"><h2 id="lettre-titre">Happy New Year 2027!</h2></div>
-    <div class="pli milieu"><p>This card found you by chance.</p><p>I hope it brings you joy, luck and lots of laughs.</p></div>
+    <div class="pli milieu"><p>Surprise! This card is for you.</p><p>I wish you joy, luck and lots of fun.</p></div>
     <div class="pli bas"><p class="fin">Merry Christmas</p><button id="fermer" class="fanion petit" type="button"><span>Make a wish</span></button></div>
   </div>
 </dialog>
-<script type="module" src="carte.js?b24fe145"></script>
-<noscript>This card needs JavaScript to come alive.</noscript>
+<script type="module" src="carte.js?4611e253"></script>
+<noscript>Please turn on JavaScript to see the card.</noscript>
 </body>
 </html>

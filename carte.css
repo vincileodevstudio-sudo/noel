@@ -72,7 +72,7 @@ body:not(.accueil) #accueil { animation: partir .7s ease-in forwards; pointer-ev
 #reglages button { width: 64px; height: 64px; display: grid; place-items: center; transition: transform .2s var(--ciel) }
 #reglages img { display: block; filter: drop-shadow(0 2px 2px #0004) }
 #reglages button:active { transform: scale(.9) rotate(-8deg) }
-.accueil #reglages { top: 29%; right: 8px }
+.accueil #reglages { top: 35%; right: 8px }
 
 /* ------------------------------------------------ la lettre, pliée en trois */
 #lettre { position: fixed; inset: 0; margin: auto; width: min(88vw, 400px); height: max-content; border: 0; padding: 0; background: none; overflow: visible; color: var(--encre); perspective: 1200px }
